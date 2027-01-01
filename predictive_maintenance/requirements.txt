@@ -1,0 +1,9 @@
+numpy
+pandas>=2.2,<3
+scikit-learn
+joblib
+fastapi
+uvicorn
+pyspark
+pytest
+httpx
