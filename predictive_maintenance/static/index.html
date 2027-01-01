@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Equipment health</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Equipment health</h1>
+<label>Readings as of <input type="datetime-local" id="at" step="3600"></label></header>
+<p id="error" role="alert"></p>
+<main><nav id="fleet" aria-label="Machines, highest risk first"></nav>
+<section><h2 id="title"></h2><p id="indicator"></p>
+<label>Window <select id="hours"><option value="72">3 days</option><option value="168" selected>7 days</option><option value="720">30 days</option></select></label>
+<div id="charts"></div><h2>Recent anomalies</h2><ul id="anomalies"></ul>
+<h2>Model performance on test period</h2><dl id="metrics"></dl></section></main>
+<script src="app.js"></script></body></html>
